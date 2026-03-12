@@ -1,8 +1,6 @@
 import { Database } from "./database.js";
 import { randomUUID } from "node:crypto";
 import { buildRoutePath } from "./utils/build-route-path.js";
-import { extractQueryParam } from "./utils/extract-query-param.js";
-import { describe } from "node:test";
 const database = new Database();
 
 export const routes = [

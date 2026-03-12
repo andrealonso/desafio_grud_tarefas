@@ -22,7 +22,6 @@ export class Database {
     if (search) {
       data = data.filter((row) => {
         return Object.entries(search).some(([key, value]) => {
-          console.log(key, value);
           return row[key].toLowerCase().includes(value.toLowerCase());
         });
       });
